@@ -61,5 +61,5 @@ There's no build step, so deploys are near-instant.
 - Add a real `og-image.png` (1200×630) for social sharing — the meta tag points
   at `/og-image.png` but the file doesn't exist yet.
 - Flesh out `privacy.html` and `terms.html` before public launch.
-- Point the hero/header "Sign in" + CTAs at the real dashboard URL once finalized
-  (currently `https://lorun.ai/dashboard`).
+- Re-add a "Sign in" link (header) pointing at the real dashboard URL once there's
+  a place to sign in — removed for now since the app login isn't live yet.
