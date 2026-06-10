@@ -1,7 +1,7 @@
 # Lorun landing page
 
 The marketing site for [lorun.ai](https://lorun.ai) — an AI tutor that connects
-to a student's Canvas courses. Plain HTML/CSS, no framework, no build step.
+to a student's Canvas/Google Classroom courses. Plain HTML/CSS, no framework, no build step.
 
 ## Files
 
