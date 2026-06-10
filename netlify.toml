@@ -1,0 +1,14 @@
+# Netlify config for the Lorun landing page.
+# No build step — this is a static site, so we just publish the repo root.
+
+[build]
+  publish = "."
+  command = ""
+
+# Security + caching headers (optional but nice).
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"

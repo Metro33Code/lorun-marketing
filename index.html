@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ── SEO ──────────────────────────────────────────────────────────── -->
+  <title>Lorun — The AI tutor that knows your Canvas courses</title>
+  <meta name="description" content="Connect Lorun to Canvas in one click. Ask anything about your readings, assignments, or rubrics — it already has them. Free to start." />
+  <link rel="canonical" href="https://lorun.ai/" />
+
+  <!-- ── Open Graph / social sharing ──────────────────────────────────── -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://lorun.ai/" />
+  <meta property="og:title" content="Lorun — The AI tutor that knows your Canvas courses" />
+  <meta property="og:description" content="Connect to Canvas in one click. Ask anything about your readings, assignments, or rubrics — it already has them." />
+  <!-- TODO: add a real 1200×630 PNG at /og-image.png before sharing widely (SVG isn't reliably supported by social scrapers). -->
+  <meta property="og:image" content="https://lorun.ai/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Lorun — The AI tutor that knows your Canvas courses" />
+  <meta name="twitter:description" content="Connect to Canvas in one click. Ask anything about your readings, assignments, or rubrics — it already has them." />
+  <meta name="twitter:image" content="https://lorun.ai/og-image.png" />
+
+  <meta name="theme-color" content="#FBFAF7" />
+  <!-- Inline SVG favicon: the accent-purple period brand mark -->
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23FBFAF7'/%3E%3Ctext x='5' y='23' font-family='-apple-system,Segoe UI,sans-serif' font-size='20' font-weight='500' fill='%231A1A20'%3EL%3C/text%3E%3Ccircle cx='22' cy='22' r='3' fill='%236E57F3'/%3E%3C/svg%3E" />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ── Header ───────────────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="wordmark" aria-label="Lorun home">Lorun<span class="dot">.</span></a>
+      <nav class="header-nav">
+        <a href="https://lorun.ai/dashboard" class="nav-link">Sign in</a>
+        <a href="#notify" class="btn btn-primary btn-sm">Get notified</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- ── Hero ───────────────────────────────────────────────────────── -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <h1>The AI tutor that automatically has all your class materials.</h1>
+          <p class="hero-sub">Connect to Canvas in one click. Ask anything about your readings, assignments, or rubrics — it already has them.</p>
+          <div class="hero-cta">
+            <a href="#notify" class="btn btn-primary btn-lg">Get notified when we launch</a>
+          </div>
+          <p class="hero-fineprint">Free to start. No credit card required.</p>
+        </div>
+
+        <!-- Product mockup (HTML/CSS browser frame — see README for why not a monolithic SVG) -->
+        <div class="hero-visual" aria-hidden="true">
+          <div class="mock-window">
+            <div class="mock-titlebar">
+              <span class="mock-dot"></span><span class="mock-dot"></span><span class="mock-dot"></span>
+              <span class="mock-url">lorun.ai/dashboard</span>
+            </div>
+            <div class="mock-body">
+              <!-- Sidebar -->
+              <aside class="mock-sidebar">
+                <div class="mock-brand">Lorun<span class="dot">.</span></div>
+                <div class="mock-pill-overdue">
+                  <span class="mock-overdue-dot"></span> 2 overdue
+                </div>
+                <div class="mock-label">Upcoming</div>
+                <div class="mock-item active">
+                  <span class="mock-file-ico"></span>
+                  <span class="mock-item-title">Carnival &amp; the grotesque body</span>
+                </div>
+                <div class="mock-item">
+                  <span class="mock-file-ico"></span>
+                  <span class="mock-item-title">Problem set 4</span>
+                </div>
+                <div class="mock-item">
+                  <span class="mock-file-ico"></span>
+                  <span class="mock-item-title">Lab report: titration</span>
+                </div>
+                <div class="mock-label">Course chats</div>
+                <div class="mock-item">
+                  <span class="mock-chat-ico"></span>
+                  <span class="mock-item-title">Russian Lit 12</span>
+                </div>
+              </aside>
+
+              <!-- Chat -->
+              <section class="mock-chat">
+                <div class="mock-strip">
+                  <span class="mock-strip-ico"></span>
+                  <span>Reading 2 files · Bakhtin_Rabelais.pdf, syllabus.pdf</span>
+                </div>
+                <div class="mock-msg-user">What is Bakhtin's concept of the carnivalesque?</div>
+                <div class="mock-msg-ai">
+                  The <strong>carnivalesque</strong> is Bakhtin's idea that carnival
+                  temporarily overturns social hierarchy through humor and the
+                  "grotesque body" — laughter, excess, and inversion that free people
+                  from the official order.
+                  <div class="mock-cites">
+                    <span class="mock-cite">Bakhtin_Rabelais.pdf · p.12</span>
+                    <span class="mock-cite">Bakhtin_Rabelais.pdf · p.47</span>
+                  </div>
+                </div>
+                <div class="mock-inputbar">
+                  <span class="mock-input">Ask about your readings…</span>
+                  <span class="mock-send">↑</span>
+                </div>
+              </section>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── How it works ───────────────────────────────────────────────── -->
+    <section class="how">
+      <div class="container">
+        <h2 class="section-head">How it works</h2>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-ico" aria-hidden="true">
+              <!-- ti-puzzle -->
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 7h3a1 1 0 0 0 1-1V5a2 2 0 0 1 4 0v1a1 1 0 0 0 1 1h3a1 1 0 0 1 1 1v3a1 1 0 0 0 1 1h1a2 2 0 0 1 0 4h-1a1 1 0 0 0-1 1v3a1 1 0 0 1-1 1h-3a1 1 0 0 1-1-1v-1a2 2 0 0 0-4 0v1a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h1a2 2 0 0 0 0-4H4a1 1 0 0 1-1-1V8a1 1 0 0 1 1-1" />
+              </svg>
+            </span>
+            <span class="step-num">Step 1</span>
+            <h3 class="step-title">Install the Lorun extension</h3>
+            <p class="step-body">Add it to Chrome in one click. Free to start.</p>
+          </li>
+
+          <li class="step">
+            <span class="step-ico" aria-hidden="true">
+              <!-- ti-plug -->
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M9 2v6M15 2v6M7 8h10v3a5 5 0 0 1-10 0zM12 16v6" />
+              </svg>
+            </span>
+            <span class="step-num">Step 2</span>
+            <h3 class="step-title">Sign into Canvas once</h3>
+            <p class="step-body">Your courses, readings, and assignments stay synced for the term.</p>
+          </li>
+
+          <li class="step">
+            <span class="step-ico" aria-hidden="true">
+              <!-- ti-sparkles -->
+              <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 3l1.6 4.4L18 9l-4.4 1.6L12 15l-1.6-4.4L6 9l4.4-1.6zM18 14l.8 2.2L21 17l-2.2.8L18 20l-.8-2.2L15 17l2.2-.8zM6 13l.6 1.6L8 15l-1.4.4L6 17l-.6-1.6L4 15l1.4-.4z" />
+              </svg>
+            </span>
+            <span class="step-num">Step 3</span>
+            <h3 class="step-title">Ask about any assignment, or your whole course</h3>
+            <p class="step-body">Every chat already has the context. No copy-pasting required.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ── Comparison / rhetorical hook ───────────────────────────────── -->
+    <section class="compare">
+      <div class="container compare-inner">
+        <h2 class="compare-head">Stop pasting assignments into ChatGPT every day.</h2>
+        <p class="compare-sub">Lorun connects to Canvas once and stays current — across all your classes.</p>
+      </div>
+    </section>
+
+    <!-- ── Email capture ──────────────────────────────────────────────── -->
+    <section class="notify" id="notify">
+      <div class="container notify-inner">
+        <h2 class="notify-head">Be first to know when Lorun launches.</h2>
+        <p class="notify-sub">Real launch coming late August 2026. Get an email the moment it's live.</p>
+
+        <!--
+          Netlify Forms: the `data-netlify` attribute + hidden `form-name` make
+          Netlify detect and store submissions automatically (free, no backend).
+          The honeypot field traps bots. JS below submits via fetch for an inline
+          thank-you; if JS is off, it falls back to a normal POST + Netlify page.
+        -->
+        <form
+          name="notify"
+          method="POST"
+          data-netlify="true"
+          netlify-honeypot="bot-field"
+          class="notify-form"
+          id="notify-form"
+        >
+          <input type="hidden" name="form-name" value="notify" />
+          <p class="hp-field">
+            <label>Don't fill this out if you're human: <input name="bot-field" /></label>
+          </p>
+          <input
+            type="email"
+            name="email"
+            required
+            placeholder="you@school.edu"
+            aria-label="Email address"
+            class="notify-input"
+          />
+          <button type="submit" class="btn btn-primary btn-lg">Notify me</button>
+        </form>
+        <p class="notify-success" id="notify-success" hidden>Thanks — you're on the list. We'll email you the moment Lorun is live.</p>
+      </div>
+    </section>
+  </main>
+
+  <!-- ── Footer ───────────────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="wordmark">Lorun<span class="dot">.</span></span>
+        <span class="footer-tagline">Made with care in Hanover, NH</span>
+      </div>
+      <nav class="footer-links">
+        <a href="/privacy.html">Privacy policy</a>
+        <a href="/terms.html">Terms of service</a>
+        <!-- TODO: confirm the best contact address — using derinlowe@gmail.com for now. -->
+        <a href="mailto:derinlowe@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // Inline AJAX submit for the Netlify form so users stay on the page.
+    (function () {
+      var form = document.getElementById('notify-form');
+      var success = document.getElementById('notify-success');
+      if (!form) return;
+
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var data = new FormData(form);
+        fetch('/', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
+          body: new URLSearchParams(data).toString(),
+        })
+          .then(function () {
+            form.hidden = true;
+            success.hidden = false;
+          })
+          .catch(function () {
+            // Network/Netlify hiccup — fall back to a normal submit so we don't lose the lead.
+            form.submit();
+          });
+      });
+    })();
+  </script>
+</body>
+</html>
