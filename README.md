@@ -57,7 +57,7 @@ There's no build step, so deploys are near-instant.
 
 ## TODOs
 
-- Replace the `Contact` email (`derinlowe@gmail.com`) if a support address is preferred.
+- Replace the `Contact` email (`derinscottlowe@gmail.com`) if a support address is preferred.
 - Add a real `og-image.png` (1200×630) for social sharing — the meta tag points
   at `/og-image.png` but the file doesn't exist yet.
 - Flesh out `privacy.html` and `terms.html` before public launch.
